@@ -31,7 +31,7 @@ export default async function DashboardLayout({
   const { data: invitations } = await supabase
     .from("friendships")
     .select("id, sender_id, status")
-    .eq("receiverId", user?.id)
+    .eq("receiver_id", user?.id)
     .eq("status", "pending");
 
   const hasInvitations = !!invitations && invitations.length > 0;
