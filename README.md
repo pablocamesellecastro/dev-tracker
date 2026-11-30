@@ -131,8 +131,6 @@ proxy.ts               Protección de rutas
 - [ ] Terminar de traducir los textos que siguen fijos en español
 - [ ] Tests automáticos
 
-## Lo que he aprendido
-
 ## Autor
 
 **Pablo Cameselle** · [LinkedIn](https://www.linkedin.com/in/pablocamesellecastro/) · [GitHub](https://github.com/pablocamesellecastro)
