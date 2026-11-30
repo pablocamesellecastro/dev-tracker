@@ -5,7 +5,6 @@ import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { supabase } from "@/lib/supabase/client";
 import { useRouter } from "next/navigation";
-import { refresh } from "next/cache";
 
 interface InvitationCardProps {
   invitationId: string;
