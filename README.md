@@ -2,7 +2,7 @@
 
 Tablero Kanban colaborativo para gestionar proyectos y tareas en equipo: crea proyectos, define tus propios estados, arrastra tareas entre columnas e invita a tus amigos a colaborar.
 
-🔗 **Demo en vivo:** [RELLENAR: tu URL de Vercel]
+**Demo en vivo:** dev-tracker-lac-nine.vercel.app
 
 ## Cuenta de prueba
 
