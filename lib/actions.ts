@@ -2,9 +2,9 @@
 
 import { createClient } from "@/lib/supabase/server";
 import { Selection } from "@heroui/react";
-import { supabase } from "./supabase/client";
+
 import { redirect } from "next/navigation";
-import { id } from "zod/locales";
+
 import { ProjectMemberRow } from "@/types/projectMember";
 import { revalidatePath } from "next/cache";
 import { cookies } from "next/headers";

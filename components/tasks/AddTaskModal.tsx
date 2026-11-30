@@ -8,13 +8,13 @@ import { Plus } from "@gravity-ui/icons";
 import type { FormEvent } from "react";
 import { Modal } from "@heroui/react";
 import { useState } from "react";
-import { Selection } from "@heroui/react";
+
 import { Input } from "@heroui/react";
 import { Select } from "@heroui/react";
 import { Label } from "@heroui/react";
 import { ListBox } from "@heroui/react";
 import { supabase } from "@/lib/supabase/client";
-import { getTranslations } from "next-intl/server";
+
 import { useTranslations } from "next-intl";
 
 interface AddTaskModalProps {

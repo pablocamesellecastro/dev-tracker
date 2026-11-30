@@ -16,7 +16,7 @@ import SelectParticipants from "./SelectParticipants";
 import { getCurrentUser } from "@/helpers/currentUser";
 import { addParticipants } from "@/lib/actions";
 import { useEffect } from "react";
-import { ReactFormState } from "react-dom/client";
+
 import { addState } from "@/lib/actions";
 import { useTranslations } from "next-intl";
 
