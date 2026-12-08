@@ -139,6 +139,7 @@ export const deleteProject = async (projectId: string) => {
     return { success: false, error: "No autorizado" };
   }
 
+  /*
   const { data: deleteProjectData, error: deleteProjectError } =
     await supabaseServer.from("projects").delete().eq("id", projectId);
 
@@ -150,7 +151,7 @@ export const deleteProject = async (projectId: string) => {
       JSON.stringify(deleteProjectError, null, 2),
     );
     return { success: false, error: deleteProjectError.message };
-  }
+  }*/
 
   revalidatePath("/");
   redirect("/");
